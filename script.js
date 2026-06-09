@@ -20,6 +20,18 @@ function showPlayerForm() {
     .classList.add("flex");
 }
 
+function startScreen() {
+  const startScreen = document.getElementById("start-screen");
+  const homeScreen = document.getElementById("home-screen");
+
+  // sembunyikan start screen
+  startScreen.classList.add("hidden");
+
+  // tampilkan home screen
+  homeScreen.classList.remove("hidden");
+  homeScreen.classList.add("flex");
+}
+
 function backToStart() {
   document
     .getElementById("home-screen")
